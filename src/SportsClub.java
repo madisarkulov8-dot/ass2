@@ -43,6 +43,6 @@ public class SportsClub {
 
     @Override
     public String toString() {
-        return "SportsClub{name='" + clubName + "', players=" + players + "}";
+        return "SportsClub{namge='" + clubName + "', players=" + players + "}";
     }
 }
